@@ -17,7 +17,7 @@ export function Tabs({ defaultValue, children, className }) {
 
 export function TabsList({ children, className }) {
   return (
-    <div className={cn("inline-flex h-10 items-center justify-center rounded-md bg-slate-800 p-1 text-slate-400", className)}>
+    <div className={cn("inline-flex h-10 items-center justify-center rounded-md bg-slate-100 p-1 text-slate-500", className)}>
       {children}
     </div>
   );
@@ -31,8 +31,8 @@ export function TabsTrigger({ value, children, className }) {
     <button
       type="button"
       className={cn(
-        "inline-flex items-center justify-center whitespace-nowrap rounded-sm px-3 py-1.5 text-sm font-medium ring-offset-slate-950 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 disabled:pointer-events-none disabled:opacity-50",
-        isActive ? "bg-slate-950 text-slate-100 shadow-sm" : "hover:bg-slate-800 hover:text-slate-200",
+        "inline-flex items-center justify-center whitespace-nowrap rounded-sm px-3 py-1.5 text-sm font-medium ring-offset-white transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 disabled:pointer-events-none disabled:opacity-50",
+        isActive ? "bg-white text-slate-900 shadow-sm" : "hover:bg-slate-200 hover:text-slate-900",
         className
       )}
       onClick={() => setActiveTab(value)}
@@ -47,7 +47,7 @@ export function TabsContent({ value, children, className }) {
   if (activeTab !== value) return null;
 
   return (
-    <div className={cn("mt-2 ring-offset-slate-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500", className)}>
+    <div className={cn("mt-2 ring-offset-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500", className)}>
       {children}
     </div>
   );

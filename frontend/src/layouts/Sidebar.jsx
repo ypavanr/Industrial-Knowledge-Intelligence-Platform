@@ -20,7 +20,7 @@ export function Sidebar() {
   return (
     <aside
       className={cn(
-        "fixed inset-y-0 left-0 z-20 mt-16 flex w-64 flex-col border-r border-slate-800 bg-slate-950 transition-transform duration-300 ease-in-out md:static md:mt-0 md:translate-x-0",
+        "fixed inset-y-0 left-0 z-20 mt-16 flex w-64 flex-col border-r border-slate-200 bg-slate-50 transition-transform duration-300 ease-in-out md:static md:mt-0 md:translate-x-0",
         isSidebarOpen ? "translate-x-0" : "-translate-x-full"
       )}
     >
@@ -34,8 +34,8 @@ export function Sidebar() {
                 cn(
                   "group flex items-center rounded-md px-3 py-2 text-sm font-medium transition-colors",
                   isActive
-                    ? "bg-slate-800 text-blue-400"
-                    : "text-slate-400 hover:bg-slate-800/50 hover:text-slate-100"
+                    ? "bg-blue-50 text-blue-700"
+                    : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 )
               }
             >
@@ -48,8 +48,8 @@ export function Sidebar() {
           ))}
         </nav>
       </div>
-      <div className="border-t border-slate-800 p-4">
-        <a href="#" className="group flex items-center rounded-md px-3 py-2 text-sm font-medium text-slate-400 hover:bg-slate-800/50 hover:text-slate-100">
+      <div className="border-t border-slate-200 p-4">
+        <a href="#" className="group flex items-center rounded-md px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100 hover:text-slate-900">
           <Settings className="mr-3 h-5 w-5 flex-shrink-0" />
           Settings
         </a>

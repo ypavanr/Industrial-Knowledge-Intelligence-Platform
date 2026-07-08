@@ -21,26 +21,26 @@ export function EquipmentGrid({ equipment }) {
               <div 
                 className={cn(
                   "flex flex-col p-3 rounded-md border transition-all hover:-translate-y-1 hover:shadow-md group",
-                  eq.status === 'critical' ? 'bg-red-950/30 border-red-900/50 hover:border-red-500' :
-                  eq.status === 'warning' ? 'bg-amber-950/30 border-amber-900/50 hover:border-amber-500' :
-                  'bg-emerald-950/30 border-emerald-900/50 hover:border-emerald-500'
+                  eq.status === 'critical' ? 'bg-red-50 border-red-200 hover:border-red-500' :
+                  eq.status === 'warning' ? 'bg-amber-50 border-amber-200 hover:border-amber-500' :
+                  'bg-emerald-50 border-emerald-200 hover:border-emerald-500'
                 )}
               >
                 <div className="flex justify-between items-start mb-2">
-                  <span className="text-xs font-mono text-slate-400 group-hover:text-slate-300">{eq.id}</span>
+                  <span className="text-xs font-mono text-slate-500 group-hover:text-slate-700">{eq.id}</span>
                   <Activity className={cn(
                     "h-3 w-3",
-                    eq.status === 'critical' ? 'text-red-400' :
-                    eq.status === 'warning' ? 'text-amber-400' : 'text-emerald-400'
+                    eq.status === 'critical' ? 'text-red-600' :
+                    eq.status === 'warning' ? 'text-amber-600' : 'text-emerald-600'
                   )} />
                 </div>
-                <div className="text-sm font-semibold text-slate-200 truncate">{eq.name}</div>
+                <div className="text-sm font-semibold text-slate-900 truncate">{eq.name}</div>
                 <div className="mt-2 flex justify-between items-end">
                   <span className="text-xs text-slate-500">Score</span>
                   <span className={cn(
                     "font-bold font-mono",
-                    eq.healthScore < 50 ? 'text-red-400' :
-                    eq.healthScore < 80 ? 'text-amber-400' : 'text-emerald-400'
+                    eq.healthScore < 50 ? 'text-red-600' :
+                    eq.healthScore < 80 ? 'text-amber-600' : 'text-emerald-600'
                   )}>
                     {eq.healthScore}%
                   </span>

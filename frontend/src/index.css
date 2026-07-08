@@ -18,16 +18,16 @@
   --color-brand-orange-hover: #d97706;
 
   /* Custom functional colors */
-  --color-bg-primary: var(--color-slate-950);
-  --color-bg-secondary: var(--color-slate-900);
-  --color-bg-tertiary: var(--color-slate-850);
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #f8fafc;
+  --color-bg-tertiary: #f1f5f9;
   
-  --color-text-primary: var(--color-slate-100);
-  --color-text-secondary: var(--color-slate-400);
-  --color-text-tertiary: var(--color-slate-500);
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-tertiary: #64748b;
 
-  --color-border-subtle: var(--color-slate-800);
-  --color-border-strong: var(--color-slate-700);
+  --color-border-subtle: #f1f5f9;
+  --color-border-strong: #e2e8f0;
 
   /* Alerts / Status */
   --color-status-success: #10b981;
@@ -35,18 +35,18 @@
   --color-status-error: #ef4444;
   --color-status-info: #3b82f6;
 
-  /* Custom shadows for dark industrial feel */
-  --shadow-industrial: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
-  --shadow-industrial-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.6), 0 4px 6px -2px rgba(0, 0, 0, 0.4);
+  /* Custom shadows for professional light feel */
+  --shadow-industrial: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --shadow-industrial-lg: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
 }
 
 @layer base {
   :root {
-    color-scheme: dark light;
+    color-scheme: light dark;
   }
 
-  /* Force dark theme default by setting base colors on body */
+  /* Force light theme default by setting base colors on body */
   body {
-    @apply bg-slate-950 text-slate-100 font-sans antialiased;
+    @apply bg-white text-slate-900 font-sans antialiased;
   }
 }

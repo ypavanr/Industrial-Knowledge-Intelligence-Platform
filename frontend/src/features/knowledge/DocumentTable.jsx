@@ -5,14 +5,14 @@ import { Badge } from '../../components/ui/Badge';
 import { FileText, FileSpreadsheet, Mail } from 'lucide-react';
 
 export function DocumentTable({ documents }) {
-  if (!documents) return <div className="h-64 bg-slate-900 animate-pulse rounded-xl" />;
+  if (!documents) return <div className="h-64 bg-slate-100 animate-pulse rounded-xl" />;
 
   const getIcon = (type) => {
     switch(type) {
-      case 'PDF': return <FileText className="h-4 w-4 text-red-400" />;
-      case 'Spreadsheet': return <FileSpreadsheet className="h-4 w-4 text-emerald-400" />;
-      case 'Email': return <Mail className="h-4 w-4 text-blue-400" />;
-      default: return <FileText className="h-4 w-4 text-slate-400" />;
+      case 'PDF': return <FileText className="h-4 w-4 text-red-600" />;
+      case 'Spreadsheet': return <FileSpreadsheet className="h-4 w-4 text-emerald-600" />;
+      case 'Email': return <Mail className="h-4 w-4 text-blue-600" />;
+      default: return <FileText className="h-4 w-4 text-slate-500" />;
     }
   }
 
@@ -39,7 +39,7 @@ export function DocumentTable({ documents }) {
                   <div className="flex items-center gap-2">
                     {getIcon(doc.type)}
                     <div>
-                      <div className="text-slate-200">{doc.title}</div>
+                      <div className="text-slate-900">{doc.title}</div>
                       <div className="text-xs text-slate-500 font-mono mt-0.5">{doc.id}</div>
                     </div>
                   </div>
@@ -49,7 +49,7 @@ export function DocumentTable({ documents }) {
                 <TableCell>
                   <div className="flex flex-wrap gap-1">
                     {doc.entities.map(e => (
-                      <Badge key={e} variant="outline" className="text-[10px] bg-slate-800/50">{e}</Badge>
+                      <Badge key={e} variant="outline" className="text-[10px] bg-slate-50">{e}</Badge>
                     ))}
                   </div>
                 </TableCell>

@@ -23,8 +23,8 @@ export function KnowledgeView() {
   return (
     <div className="space-y-6 pb-8">
       <div>
-        <h1 className="text-2xl font-bold tracking-tight text-slate-100 m-0">Universal Knowledge Ingestion</h1>
-        <p className="text-slate-400 m-0 mt-1">Ingest unstructured data to automatically populate the industrial knowledge graph.</p>
+        <h1 className="text-2xl font-bold tracking-tight text-slate-900 m-0">Universal Knowledge Ingestion</h1>
+        <p className="text-slate-500 m-0 mt-1">Ingest unstructured data to automatically populate the industrial knowledge graph.</p>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">

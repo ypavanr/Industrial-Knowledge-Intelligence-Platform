@@ -28,8 +28,8 @@ export function DashboardView() {
     <div className="space-y-6 pb-8">
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-100 m-0">Plant Overview</h1>
-          <p className="text-slate-400 m-0 mt-1">UnifiedAsset operational intelligence dashboard.</p>
+          <h1 className="text-2xl font-bold tracking-tight text-slate-900 m-0">Plant Overview</h1>
+          <p className="text-slate-500 m-0 mt-1">UnifiedAsset operational intelligence dashboard.</p>
         </div>
         <Button onClick={() => navigate('/copilot')} className="gap-2 shrink-0 shadow-industrial-lg shadow-blue-500/20">
           <Sparkles className="h-4 w-4" />

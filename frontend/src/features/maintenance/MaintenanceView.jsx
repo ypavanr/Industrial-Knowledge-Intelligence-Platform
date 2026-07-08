@@ -27,8 +27,8 @@ export function MaintenanceView() {
   return (
     <div className="space-y-6 pb-8">
       <div>
-        <h1 className="text-2xl font-bold tracking-tight text-slate-100 m-0">Maintenance & RCA</h1>
-        <p className="text-slate-400 m-0 mt-1">Asset intelligence, predictive maintenance, and root cause analysis.</p>
+        <h1 className="text-2xl font-bold tracking-tight text-slate-900 m-0">Maintenance & RCA</h1>
+        <p className="text-slate-500 m-0 mt-1">Asset intelligence, predictive maintenance, and root cause analysis.</p>
       </div>
 
       <Tabs defaultValue="asset" className="w-full">
@@ -47,8 +47,8 @@ export function MaintenanceView() {
         </TabsContent>
         
         <TabsContent value="schedule">
-          <div className="h-64 flex items-center justify-center border border-dashed border-slate-700 rounded-xl bg-slate-900/50">
-            <p className="text-slate-400">Maintenance schedule Gantt view simulation...</p>
+          <div className="h-64 flex items-center justify-center border border-dashed border-slate-300 rounded-xl bg-slate-50">
+            <p className="text-slate-500">Maintenance schedule Gantt view simulation...</p>
           </div>
         </TabsContent>
       </Tabs>
