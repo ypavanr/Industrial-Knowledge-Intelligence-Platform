@@ -1,4 +1,7 @@
 .env
+# frontend/.env holds only a public localhost URL (no secrets) — commit it
+# so the frontend points at the backend out of the box on a fresh clone.
+!frontend/.env
 __pycache__/
 *.pyc
 .pytest_cache/

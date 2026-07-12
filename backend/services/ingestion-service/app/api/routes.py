@@ -5,13 +5,16 @@ from fastapi import APIRouter, Depends, File, HTTPException, Query, UploadFile
 from sqlalchemy import func
 from sqlalchemy.orm import Session
 
+from shared.logging import get_logger
 from shared.models import Document
 from shared.schemas import DocumentDetail, DocumentListResponse, DocumentSummary, StatusResponse, UploadResponseItem
+from shared.storage import get_storage_client
 
 from app.api.deps import get_db
 from app.services.ingest import process_upload_batch
 
 router = APIRouter()
+logger = get_logger(__name__)
 
 
 @router.post("/upload", response_model=list[UploadResponseItem])
@@ -69,6 +72,21 @@ def list_documents(
         page_size=page_size,
         items=[DocumentSummary.model_validate(doc) for doc in items],
     )
+
+
+@router.delete("/documents")
+def clear_all_documents(db: Session = Depends(get_db)) -> dict:
+    """Deletes every document row (pipeline_events/metadata cascade) and every
+    object in MinIO. Irreversible — this is the "Clear Library" admin action,
+    meant for wiping test data between runs, not a real data-retention API."""
+    deleted_count = db.query(Document).count()
+    db.query(Document).delete(synchronize_session=False)
+    db.commit()
+
+    storage_deleted = get_storage_client().clear_bucket()
+
+    logger.warning("documents.cleared", deleted_documents=deleted_count, deleted_objects=storage_deleted)
+    return {"deleted_documents": deleted_count, "deleted_storage_objects": storage_deleted}
 
 
 @router.get("/document/{document_id}", response_model=DocumentDetail)

@@ -29,6 +29,16 @@ class JSONFormatter(logging.Formatter):
         return json.dumps(payload, default=str)
 
 
+class _SuppressHealthCheckNoise(logging.Filter):
+    """Docker's healthcheck hits /health every ~10s per container — that's
+    pure noise next to the structured business-event logs. Real requests
+    (POST /upload, GET /documents, ...) from the frontend still show up."""
+
+    def filter(self, record: logging.LogRecord) -> bool:
+        message = record.getMessage()
+        return "/health " not in message and "/health\"" not in message
+
+
 class _ExtraAdapter(logging.LoggerAdapter):
     """Allows logger.info("msg", document_id=..., stage=...) style calls."""
 
@@ -52,6 +62,8 @@ def configure_logging(service_name: str, level: str = "INFO") -> None:
     # Quiet down noisy third-party loggers by default.
     for noisy in ("pika", "urllib3", "botocore"):
         logging.getLogger(noisy).setLevel("WARNING")
+
+    logging.getLogger("uvicorn.access").addFilter(_SuppressHealthCheckNoise())
 
 
 def get_logger(name: str) -> _ExtraAdapter:

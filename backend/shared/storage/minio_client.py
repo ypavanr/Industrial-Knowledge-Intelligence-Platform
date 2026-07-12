@@ -5,6 +5,7 @@ from functools import lru_cache
 from typing import Any
 
 from minio import Minio
+from minio.deleteobjects import DeleteObject
 from minio.error import S3Error
 
 from shared.config import get_settings
@@ -50,6 +51,18 @@ class StorageClient:
 
     def download_json(self, object_key: str) -> dict[str, Any]:
         return json.loads(self.download_bytes(object_key).decode("utf-8"))
+
+    def clear_bucket(self) -> int:
+        """Deletes every object in the bucket (originals + parsed JSON artifacts).
+        Used by the "Clear Library" admin action — irreversible."""
+        objects = self.client.list_objects(self.bucket, recursive=True)
+        to_delete = [DeleteObject(obj.object_name) for obj in objects]
+        if not to_delete:
+            return 0
+        errors = list(self.client.remove_objects(self.bucket, to_delete))
+        for error in errors:
+            raise RuntimeError(f"failed to delete object {error.object_name}: {error}")
+        return len(to_delete)
 
     def exists(self, object_key: str) -> bool:
         try:
