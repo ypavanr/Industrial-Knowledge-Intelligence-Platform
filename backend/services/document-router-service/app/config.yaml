@@ -1,0 +1,66 @@
+categories:
+  Equipment Manual:
+    keywords:
+      manual: 3
+      instruction manual: 4
+      installation: 2
+      maintenance: 2
+      specification: 2
+      troubleshooting: 3
+      revision history: 3
+      warning: 1
+      caution: 1
+  Inspection:
+    keywords:
+      inspection: 4
+      verified: 2
+      approved: 2
+      signature: 1
+      checklist: 3
+  Incident:
+    keywords:
+      incident: 4
+      root cause: 5
+      corrective action: 4
+      severity: 3
+      failure: 2
+  Vendor:
+    keywords:
+      quotation: 4
+      invoice: 4
+      purchase order: 4
+      vendor: 3
+      supplier: 3
+  Work Order:
+    keywords:
+      work order: 5
+      technician: 3
+      completion: 2
+      job: 1
+  Safety:
+    keywords:
+      ppe: 4
+      hazard: 3
+      warning: 1
+      emergency: 3
+      lockout: 4
+      tagout: 4
+  Agreement:
+    keywords:
+      agreement: 4
+      contract: 4
+      terms and conditions: 4
+      sla: 3
+      effective date: 2
+      party: 2
+
+pipelines:
+  Equipment Manual: manual_pipeline
+  Inspection: inspection_pipeline
+  Incident: incident_pipeline
+  Vendor: vendor_pipeline
+  Work Order: work_order_pipeline
+  Safety: safety_pipeline
+  Agreement: agreement_pipeline
+
+confidence_threshold: 90

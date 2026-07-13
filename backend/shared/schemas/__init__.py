@@ -16,7 +16,14 @@ from .events import (
     UploadedEvent,
 )
 from .parsed import OcrPageResult, ParsedDocument, ParsedHeading, ParsedImage, ParsedPageText, ParsedTable
-
+from .routing import (
+    RoutingResult,
+    DocumentRoutedEvent,
+    KeywordMatch,
+    FileMetadata,
+    DocumentAnalysis,
+    ComplexityScore
+)
 __all__ = [
     "DocumentDetail",
     "DocumentListResponse",
@@ -37,4 +44,10 @@ __all__ = [
     "ParsedPageText",
     "ParsedTable",
     "OcrPageResult",
+    "RoutingResult",
+    "DocumentRoutedEvent",
+    "KeywordMatch",
+    "FileMetadata",
+    "DocumentAnalysis",
+    "ComplexityScore",
 ]

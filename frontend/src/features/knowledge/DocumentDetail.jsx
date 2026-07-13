@@ -67,7 +67,7 @@ export function DocumentDetail({ detail, loading, error }) {
           label="Classification"
           value={
             detail.classification
-              ? `${detail.classification} (${Math.round((detail.classification_confidence || 0) * 100)}%)`
+              ? `${detail.classification} (${Math.round(detail.classification_confidence || 0)}%)`
               : '—'
           }
         />

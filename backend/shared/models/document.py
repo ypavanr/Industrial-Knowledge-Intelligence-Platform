@@ -51,6 +51,9 @@ class Document(Base):
     doc_metadata: Mapped["Metadata | None"] = relationship(
         back_populates="document", uselist=False, cascade="all, delete-orphan"
     )
+    document_routing: Mapped["DocumentRouting | None"] = relationship(
+        back_populates="document", uselist=False, cascade="all, delete-orphan"
+    )
 
 
 class PipelineEvent(Base):
@@ -110,3 +113,25 @@ class Metadata(Base):
     )
 
     document: Mapped["Document"] = relationship(back_populates="doc_metadata")
+
+
+class DocumentRouting(Base):
+    """Routing decisions from the Document Intelligence Router."""
+
+    __tablename__ = "document_routing"
+
+    document_id: Mapped[uuid.UUID] = mapped_column(
+        UUID(as_uuid=True), ForeignKey("documents.document_id", ondelete="CASCADE"), primary_key=True
+    )
+    document_type: Mapped[str] = mapped_column(Text, nullable=False)
+    confidence: Mapped[float] = mapped_column(Float, nullable=False)
+    classification_method: Mapped[str] = mapped_column(Text, nullable=False)
+    requires_llm_classification: Mapped[bool] = mapped_column(Boolean, nullable=False)
+    recommended_pipeline: Mapped[str] = mapped_column(Text, nullable=False)
+    routing_result: Mapped[dict] = mapped_column(JSONB, nullable=False)
+    routed_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), nullable=False
+    )
+
+    document: Mapped["Document"] = relationship(back_populates="document_routing")
+

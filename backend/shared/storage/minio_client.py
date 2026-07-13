@@ -49,6 +49,9 @@ class StorageClient:
             response.close()
             response.release_conn()
 
+    def download_file(self, object_key: str, file_path: str) -> None:
+        self.client.fget_object(self.bucket, object_key, file_path)
+
     def download_json(self, object_key: str) -> dict[str, Any]:
         return json.loads(self.download_bytes(object_key).decode("utf-8"))
 

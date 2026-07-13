@@ -138,15 +138,13 @@ services:
       retries: 5
       start_period: 10s
 
-  classifier-service:
+  document-router-service:
     build:
       context: ./backend
-      dockerfile: services/classifier-service/Dockerfile
+      dockerfile: services/document-router-service/Dockerfile
     <<: *service-env
     ports:
       - "8004:8000"
-    extra_hosts:
-      - "host.docker.internal:host-gateway"  # lets LLM_PROVIDER=ollama reach a host-installed Ollama
     depends_on:
       postgres:
         condition: service_healthy
