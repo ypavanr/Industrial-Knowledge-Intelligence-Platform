@@ -54,6 +54,9 @@ class Document(Base):
     document_routing: Mapped["DocumentRouting | None"] = relationship(
         back_populates="document", uselist=False, cascade="all, delete-orphan"
     )
+    extraction_result: Mapped["ExtractionResult | None"] = relationship(
+        back_populates="document", uselist=False, cascade="all, delete-orphan"
+    )
 
 
 class PipelineEvent(Base):
@@ -134,4 +137,26 @@ class DocumentRouting(Base):
     )
 
     document: Mapped["Document"] = relationship(back_populates="document_routing")
+
+
+class ExtractionResult(Base):
+    """Extraction results from the Extraction Stage."""
+
+    __tablename__ = "extraction_results"
+
+    document_id: Mapped[uuid.UUID] = mapped_column(
+        UUID(as_uuid=True), ForeignKey("documents.document_id", ondelete="CASCADE"), primary_key=True
+    )
+    document_type: Mapped[str] = mapped_column(Text, nullable=False)
+    extracted_text: Mapped[str | None] = mapped_column(Text, nullable=True)
+    tables: Mapped[list | None] = mapped_column(JSONB, nullable=True)
+    entities: Mapped[list | None] = mapped_column(JSONB, nullable=True)
+    ocr_engine_log: Mapped[list | None] = mapped_column(JSONB, nullable=True)
+    validation_flags: Mapped[dict | None] = mapped_column(JSONB, nullable=True)
+    low_confidence: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    extracted_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), nullable=False
+    )
+
+    document: Mapped["Document"] = relationship(back_populates="extraction_result")
 

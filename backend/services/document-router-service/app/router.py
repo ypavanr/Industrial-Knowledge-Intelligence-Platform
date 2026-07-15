@@ -47,7 +47,7 @@ class DocumentRouterEngine:
         content_sample, analysis = self._sample_content(file_path, file_metadata)
         
         # Stage 3
-        doc_type, confidence, matched_keywords = self._classify(content_sample, filename)
+        doc_type, confidence, matched_keywords = self._classify(content_sample, filename, analysis)
         
         # Stage 4
         requires_llm = confidence < self.confidence_threshold
@@ -235,7 +235,7 @@ class DocumentRouterEngine:
         )
         return content_sample, analysis
 
-    def _classify(self, content: str, filename: str) -> Tuple[str, float, List[KeywordMatch]]:
+    def _classify(self, content: str, filename: str, analysis: DocumentAnalysis) -> Tuple[str, float, List[KeywordMatch]]:
         content_lower = content.lower()
         filename_lower = filename.lower()
         
@@ -270,6 +270,14 @@ class DocumentRouterEngine:
             second_score = sorted_scores[1][1]
         else:
             second_score = 0
+            
+        # P&ID Heuristic Override:
+        # If it contains high drawing density and isn't explicitly named manual/report
+        is_explicit = "manual" in filename_lower or "report" in filename_lower
+        if analysis.contains_vector_graphics and analysis.drawing_density > 50.0 and not is_explicit:
+            if top_score < 20 or top_cat != "P&ID":  
+                # Override rule
+                return "P&ID", 95.0, [KeywordMatch(keyword="heuristic:high_drawing_density", weight=10, count=1)]
             
         # Margin-based confidence: difference between top and second divided by top (scale to 100)
         margin = (top_score - second_score) / top_score if top_score > 0 else 0

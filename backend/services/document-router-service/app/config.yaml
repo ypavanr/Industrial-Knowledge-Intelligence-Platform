@@ -53,6 +53,20 @@ categories:
       sla: 3
       effective date: 2
       party: 2
+  P&ID:
+    keywords:
+      diagram: 2
+      schematic: 3
+      p&id: 5
+      drawing: 2
+  Training:
+    keywords:
+      training: 5
+      q&a: 4
+      question: 2
+      answer: 2
+      guide: 3
+      tutorial: 3
 
 pipelines:
   Equipment Manual: manual_pipeline
@@ -62,5 +76,7 @@ pipelines:
   Work Order: work_order_pipeline
   Safety: safety_pipeline
   Agreement: agreement_pipeline
+  P&ID: pid_pipeline
+  Training: training_pipeline
 
 confidence_threshold: 90

@@ -2,23 +2,14 @@ import React from 'react';
 import { Badge } from '../../components/ui/Badge';
 import { AlertCircle, Clock } from 'lucide-react';
 
-const METADATA_FIELDS = [
-  ['equipment', 'Equipment'],
-  ['asset_id', 'Asset ID'],
-  ['machine', 'Machine'],
-  ['part_number', 'Part Number'],
-  ['vendor', 'Vendor'],
-  ['department', 'Department'],
-  ['failure_type', 'Failure Type'],
-  ['work_order', 'Work Order'],
-  ['serial_number', 'Serial Number'],
-  ['drawing_number', 'Drawing Number'],
-  ['doc_date', 'Date'],
-  ['revision', 'Revision'],
-  ['technician', 'Technician'],
-  ['plant', 'Plant'],
-  ['location', 'Location'],
-];
+const ENTITY_LABELS = {
+  equipment_tag: 'Equipment',
+  vendor_name: 'Vendor',
+  part_number: 'Part Number',
+  location: 'Location',
+  date: 'Date',
+  po_number: 'PO Number',
+};
 
 function formatBytes(bytes) {
   if (bytes == null) return '—';
@@ -53,9 +44,10 @@ export function DocumentDetail({ detail, loading, error }) {
   }
   if (!detail) return null;
 
-  const metadata = detail.metadata;
-  const populatedMetadata = metadata ? METADATA_FIELDS.filter(([key]) => metadata[key] != null) : [];
-  const extraEntries = metadata ? Object.entries(metadata.extra_metadata || {}).filter(([, v]) => v != null) : [];
+  const ext = detail.extraction_result;
+  const entities = ext?.entities || [];
+  const tablesCount = ext?.tables?.length || 0;
+  const validationFlags = ext?.validation_flags || {};
 
   return (
     <div className="p-5 bg-slate-50 border-t border-slate-200 space-y-5 text-sm">
@@ -93,46 +85,51 @@ export function DocumentDetail({ detail, loading, error }) {
         </ol>
       </div>
 
-      {metadata && (
+      {ext && (
         <div>
-          <h5 className="font-semibold text-slate-700 mb-2">Extracted Metadata</h5>
-          {populatedMetadata.length === 0 && extraEntries.length === 0 ? (
-            <p className="text-slate-400 text-xs">No fields extracted yet.</p>
-          ) : (
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 bg-white rounded-md border border-slate-200 p-3">
-              {populatedMetadata.map(([key, label]) => (
-                <Info key={key} label={label} value={metadata[key]} />
-              ))}
-              {extraEntries.length > 0 && (
-                <div className="col-span-2 md:col-span-4">
-                  <div className="text-[11px] uppercase tracking-wide text-slate-400 font-medium mb-1">
-                    Extra (not in fixed schema)
-                  </div>
-                  <div className="flex flex-wrap gap-1.5">
-                    {extraEntries.map(([key, value]) => (
-                      <Badge key={key} variant="outline" className="text-[10px]">
-                        {key}: {String(value)}
-                      </Badge>
-                    ))}
-                  </div>
-                </div>
-              )}
+          <h5 className="font-semibold text-slate-700 mb-2">Extraction Results</h5>
+          <div className="bg-white rounded-md border border-slate-200 p-4 space-y-4">
+            
+            {/* Entities */}
+            {entities.length > 0 ? (
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-4 pb-4 border-b border-slate-100">
+                {entities.map((ent, idx) => (
+                  <Info 
+                    key={idx} 
+                    label={ENTITY_LABELS[ent.type] || ent.type.replace('_', ' ')} 
+                    value={ent.value} 
+                  />
+                ))}
+              </div>
+            ) : (
+              <p className="text-slate-400 text-xs pb-2">No entities extracted.</p>
+            )}
+
+            {/* Content Summary */}
+            <div className="grid grid-cols-2 gap-4 pb-4 border-b border-slate-100">
+              <Info label="Tables Extracted" value={tablesCount} />
+              <Info label="Text Preview" value={ext.extracted_text ? `${ext.extracted_text.substring(0, 100)}...` : '—'} />
             </div>
-          )}
-          {(metadata.safety_tags?.length > 0 || metadata.quality_tags?.length > 0) && (
-            <div className="flex flex-wrap gap-1.5 mt-2">
-              {metadata.safety_tags?.map((tag) => (
-                <Badge key={`safety-${tag}`} variant="destructive" className="text-[10px]">
-                  ⚠ {tag}
-                </Badge>
-              ))}
-              {metadata.quality_tags?.map((tag) => (
-                <Badge key={`quality-${tag}`} variant="primary" className="text-[10px]">
-                  {tag}
-                </Badge>
-              ))}
+
+            {/* Validation Flags */}
+            <div className="space-y-1.5">
+              <div className="text-[11px] uppercase tracking-wide text-slate-400 font-medium">Validation Flags</div>
+              <div className="flex flex-wrap gap-1.5">
+                {ext.low_confidence && (
+                  <Badge variant="warning" className="text-[10px]">Low Confidence OCR</Badge>
+                )}
+                {Object.keys(validationFlags).length === 0 && !ext.low_confidence && (
+                  <span className="text-xs text-slate-500">None</span>
+                )}
+                {Object.entries(validationFlags).map(([key, val]) => (
+                  <Badge key={key} variant={val ? "warning" : "outline"} className="text-[10px]">
+                    {key}: {String(val)}
+                  </Badge>
+                ))}
+              </div>
             </div>
-          )}
+
+          </div>
         </div>
       )}
     </div>

@@ -42,28 +42,15 @@ class DocumentListResponse(BaseModel):
     items: list[DocumentSummary]
 
 
-class MetadataOut(BaseModel):
+class ExtractionResultOut(BaseModel):
     model_config = ConfigDict(from_attributes=True)
 
-    equipment: str | None = None
-    asset_id: str | None = None
-    machine: str | None = None
-    part_number: str | None = None
-    vendor: str | None = None
-    department: str | None = None
-    failure_type: str | None = None
-    work_order: str | None = None
-    serial_number: str | None = None
-    drawing_number: str | None = None
-    doc_date: date | None = None
-    revision: str | None = None
-    technician: str | None = None
-    plant: str | None = None
-    location: str | None = None
-    safety_tags: list[str] | None = None
-    quality_tags: list[str] | None = None
-    extraction_confidence: float | None = None
-    extra_metadata: dict = {}
+    extracted_text: str | None = None
+    tables: list | None = None
+    entities: list | None = None
+    validation_flags: dict | None = None
+    low_confidence: bool = False
+    extracted_at: datetime
 
 
 class DocumentDetail(DocumentSummary):
@@ -73,10 +60,7 @@ class DocumentDetail(DocumentSummary):
     storage_path: str
     classification_confidence: float | None
     pipeline_events: list[PipelineEventOut] = []
-    # The ORM relationship is named `doc_metadata` (SQLAlchemy's declarative
-    # Base reserves `metadata` for its own MetaData object), but the API
-    # shape should just be `metadata`.
-    metadata: MetadataOut | None = Field(default=None, validation_alias="doc_metadata")
+    extraction_result: ExtractionResultOut | None = None
 
 
 class StatusResponse(BaseModel):
