@@ -97,11 +97,9 @@ def _build_pipeline_options():
     options.do_ocr = True
     options.ocr_options = EasyOcrOptions(use_gpu=GPU_AVAILABLE, lang=["en"])
 
-    # Tables aren't figures, so their text is still extracted, but FAST mode
-    # skips the heavier structure-accuracy passes we don't need just to read
-    # the text out.
+    # Tables aren't figures, so their text is still extracted.
     options.do_table_structure = True
-    options.table_structure_options.mode = TableFormerMode.FAST
+    options.table_structure_options.mode = TableFormerMode.ACCURATE
 
     # We only want text - figures/pictures are never classified, described,
     # or otherwise analyzed, and we don't bother materializing image crops
@@ -174,21 +172,26 @@ def _table_to_text(table):
         return ""
 
 
-def extract_text_regions(docling_document):
+def extract_page_intelligence(docling_document):
     """
-    Walks the parsed document and returns only text content, grouped by
-    page. docling_document.pictures is intentionally never touched here -
-    that's what keeps figures out of the output entirely.
+    Walks the parsed document and returns categorized content (layout, tables, figures), 
+    grouped by page.
     """
     pages = {}
+
+    def get_page(page_no):
+        if page_no not in pages:
+            pages[page_no] = {"layout": [], "tables": [], "figures": []}
+        return pages[page_no]
 
     for item in docling_document.texts:
         page_no = _page_of(item)
         if page_no is None:
             continue
-        pages.setdefault(page_no, []).append({
+        get_page(page_no)["layout"].append({
+            "type": item.label.name if hasattr(item, "label") else "TEXT",
             "text": item.text,
-            "confidence": round(float(getattr(item, "confidence", 1.0)), 4),
+            "confidence": round(float(getattr(item, "confidence", 1.0)), 4) if hasattr(item, "confidence") else 1.0,
             "bounding_box": _bbox_of(item),
         })
 
@@ -197,16 +200,35 @@ def extract_text_regions(docling_document):
         if page_no is None:
             continue
         flat_text = _table_to_text(table)
-        if flat_text:
-            pages.setdefault(page_no, []).append({
-                "text": flat_text,
-                "confidence": 1.0,
-                "bounding_box": _bbox_of(table),
-            })
+        html_content = ""
+        try:
+            html_content = table.export_to_html()
+        except Exception:
+            pass
+            
+        get_page(page_no)["tables"].append({
+            "text": flat_text,
+            "html": html_content,
+            "bounding_box": _bbox_of(table),
+        })
+        
+    for pic in docling_document.pictures:
+        page_no = _page_of(pic)
+        if page_no is None:
+            continue
+        get_page(page_no)["figures"].append({
+            "type": pic.label.name if hasattr(pic, "label") else "PICTURE",
+            "bounding_box": _bbox_of(pic),
+        })
 
     max_page = max(pages.keys(), default=0)
     return [
-        {"page": page_no, "text_regions": pages.get(page_no, [])}
+        {
+            "page": page_no,
+            "layout": pages.get(page_no, {}).get("layout", []),
+            "tables": pages.get(page_no, {}).get("tables", []),
+            "figures": pages.get(page_no, {}).get("figures", []),
+        }
         for page_no in range(1, max_page + 1)
     ]
 
@@ -233,7 +255,7 @@ async def extract_document(file: UploadFile = File(...)):
             tmp_path = tmp.name
 
         conv_result = converter.convert(tmp_path)
-        results = extract_text_regions(conv_result.document)
+        results = extract_page_intelligence(conv_result.document)
     except HTTPException:
         raise
     except Exception as e:
