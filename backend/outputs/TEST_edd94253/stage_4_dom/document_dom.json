@@ -1,0 +1,1021 @@
+{
+    "document_id": "TEST_edd94253",
+    "title": "",
+    "sections": [
+        {
+            "id": "SEC000",
+            "title": "ROOT",
+            "page_start": 1,
+            "page_end": 6,
+            "children": [
+                {
+                    "id": "PAGE001_OBJ00002",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        85.91998291015625,
+                        84.17057800292969,
+                        109.38238525390625,
+                        107.63297271728516
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "\u2014"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00003",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        85.91998291015625,
+                        124.01223754882812,
+                        370.9171447753906,
+                        139.12744140625
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "END USER LICENSE AGREEMENT (EULA)"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00004",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        85.91998291015625,
+                        167.2321014404297,
+                        217.99798583984375,
+                        180.31690979003906
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "Part 1: General terms"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00005",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        85.91999816894531,
+                        195.40969848632812,
+                        525.9124755859375,
+                        231.2557830810547
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "1.   Introduction Please read the terms and conditions of this End User License Agreement (\u201cAgreement\u201d) carefully: This end-user license agreement is a legal document between You and ABB for the Product identified below."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00006",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        85.91999816894531,
+                        246.14747619628906,
+                        525.7872924804688,
+                        292.3426818847656
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "This End User License Agreement (\u201cAgreement\u201d) is an agreement between You and ABB (\u201cABB\u201d) for using the Product and not with any other party including any party from whom you may have down- loaded the  ABBEcoControl mobile application . The terms and conditions contained in this Agree- ment apply to Your use of the Product."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00007",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        85.91999816894531,
+                        307.6719055175781,
+                        525.8219604492188,
+                        390.1358337402344
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "By downloading, installing, copying, accessing, clicking on an \u201caccept\u201d button, or otherwise using the Product, You are agreeing to the terms of this agreement. If You are downloading, installing, copying, accessing, clicking on an \u201caccept\u201d button, or otherwise using the Product on behalf of a company or other entity, \u201cYou\u201d means that entity, and You are binding that entity to this Agreement. You represent and war- rant that You have the legal power and authority to enter into this Agreement and that, if the licensee is an entity, this Agreement is entered into by an employee or agent with all necessary authority to bind that entity to this Agreement."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00008",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        85.91999816894531,
+                        405.3518371582031,
+                        525.9121704101562,
+                        451.3358154296875
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "If You do not agree to these terms : Do not (i) download, install, copy, access or otherwise use the Product (ii) click on an \u201caccept\u201d button; and promptly return the unused media, documentation, and proof of enti- tlement to the party from which it was obtained. If the Product was downloaded or otherwise installed, please destroy all copies of the Product."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00009",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        102.95999908447266,
+                        466.3697509765625,
+                        180.63818359375,
+                        477.6497497558594
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "2.   Definitions"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00010",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        85.91999816894531,
+                        494.3918151855469,
+                        486.3238220214844,
+                        503.4158020019531
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "\u201cAuthorized Use\u201d:  the specified level at which You are authorized to execute or run the Product."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00011",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        85.91999053955078,
+                        508.3819274902344,
+                        525.8712768554688,
+                        517.8571166992188
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "\"ABB \u0001Data\u0001Privacy\u0001Policy\"\u0001 means \u0001ABB's\u0001data\u0001privacy\u0001policy,\u0001available\u0001at\u0001https://new.abb.com/pri-"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00012",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        85.91999816894531,
+                        524.4617919921875,
+                        385.57672119140625,
+                        533.93701171875
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "vacy-notice/customer \u0001as\u0001may\u0001be\u0001updated\u0001by\u0001ABB\u0001from\u0001time\u0001to\u0001time."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00013",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        85.91999816894531,
+                        539.99169921875,
+                        525.9843139648438,
+                        683.17578125
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "\u201cProduct\u201d  shall mean ABBEcoControl mobile application and related information provided by ABB under this agreement. Software includes a mobile application and a license certificate, and may include a license key, associated media, printed materials, and online or electronic documentation. The Product software includes a number of functional options and selectable configuration and capacity limits which are spec- ified in the license certificate. The Product may include software owned by a third party. For such software separate license terms and conditions may apply. Specifications:  means the end user technical documentation created by ABB and provided with the Prod- uct. \u201cThird Party Software\u201d:  means object code versions of software (computer programs assembled, com- piled, or converted to magnetic or electronic binary form on software media, which are readable and usa- ble by computer equipment) as licensed by ABB from third parties and sublicensed to You. \u201cYou\u201d and \u201cYour\u201d:  the individual or legal entity."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00014",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        102.96000671386719,
+                        698.4497680664062,
+                        204.8112030029297,
+                        709.729736328125
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "3.   Grant of license"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00001",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        298.79998779296875,
+                        756.167236328125,
+                        312.1451110839844,
+                        763.6119995117188
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "1/6"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE002_OBJ00017",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 2,
+                    "bbox": [
+                        85.91996765136719,
+                        63.11178207397461,
+                        525.82177734375,
+                        121.09586334228516
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "ABB hereby grants You a non-exclusive, non-transferable license to use the Product for the now to the Authorized Use in connection with ABB wiring devices provided that You have lawfully obtained the Prod- uct. The Product is owned or licensed by ABB, and is protected by copyright laws and international copyright treaties, as well as other intellectual property laws and treaties. The Product is licensed, not sold."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE002_OBJ00018",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 2,
+                    "bbox": [
+                        85.91996765136719,
+                        136.36978149414062,
+                        525.9482421875,
+                        245.41587829589844
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "4.   License limitations You shall have no right to access, copy, alter, make publicly available or in any other way exploit or use the source code of the Product. You agree that You shall not, except to the extent that such actions are explic- itly permitted by mandatory applicable laws, attempt to reverse compile, decompile, disassemble or re- verse engineer the Product, nor shall You amalgamate, amend, incorporate, modify, reproduce or other- wise alter the same into or with any other software. You shall not attempt to make any part of the Product available to any third party or otherwise allow ac- cess to the same to any third party if not strictly necessary for the deployment of the Product and in any case under its direct liability and responsibility."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE002_OBJ00019",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 2,
+                    "bbox": [
+                        85.91996765136719,
+                        260.6897888183594,
+                        525.9954223632812,
+                        430.6957702636719
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "5.   Use limitations You may not use the product for planning, construction, maintenance, or operation, directly or indirectly, of nuclear facilities, flight navigation, aircraft control, air traffic control and ground support equipment, missile technology, and facilities for weapons of mass destruction, unless this use is explicitly approved by ABB in writing in each and every case. Such approval shall be granted only if ABB\u2019s liability for damage to property, personal injury and death, damage to plant as well as property located there or in its vicinity, and all consequential and incidental costs and losses connected with any of the aforesaid is excluded by law and by contract to the satisfaction of ABB. For the purposes of this agreement the term \u201dnuclear facilities\u201d shall mean any nuclear facility, including, but not limited to, nuclear power plants, nuclear fuel manufacturing plants, uranium enrichment plants, uranium conversion plants, spent nuclear fuel conversion plants, spent nuclear fuel storage plants, and research reactors. The term \u201cfacilities for weapons of mass destruction\u201d shall mean any facility for design, manufacturing, storage, transportation, controlling, dispatching, and destruction of weapons of mass destruction, including, but not limited to, nuclear, chemical, and biological weapons."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE002_OBJ00020",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 2,
+                    "bbox": [
+                        85.91996765136719,
+                        445.9697265625,
+                        525.8939819335938,
+                        530.7757568359375
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "6.   Copies of Licensed Product You may make a reasonable number of backup copies of the Product as is consistent with Your normal backup or disaster recovery procedures. You shall maintain a log of the number and location of all originals and copies of the Product, which shall be provided to ABB upon request. Any copies made for disaster recovery purposes may not be used by You in any manner except in the event of a disaster. In the event of a disaster which causes You to use any copy of the Licensed Software, You must promptly inform ABB of the disaster and must stop using such copy promptly after the disaster is abated."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE002_OBJ00021",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 2,
+                    "bbox": [
+                        85.91996002197266,
+                        545.8096923828125,
+                        526.0146484375,
+                        606.0225219726562
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "7.   Proprietary rights As between the parties, all right, title and interest, including all Intellectual Property Rights, in and to the Software or other ABB intellectual property (collectively and for the purposes of this Sections referred to as \u201c ABB Content \u201d) are and remain exclusively with ABB or its licensors. You shall have no rights in and to the ABB Content, other than those expressly granted pursuant to this Agreement."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE002_OBJ00022",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 2,
+                    "bbox": [
+                        85.91996002197266,
+                        621.0272827148438,
+                        525.8993530273438,
+                        715.9425659179688
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "You will not (i) use the ABB Content for any third-party use including license, sublicense, sell, resell, lease, transfer, assign, distribute, disclose, or otherwise commercially exploit or make it, or any por- tion thereof, available to any third party in any manner; (ii) modify, tamper with, repair or make de- rivative works based upon the ABB Content; (iii) copy, reproduce, publish, reverse engineer, attempt to derive the source code of, modify, disassemble, decompile or create derivative works of the ABB Content (except to the extent that applicable Laws prohibits reverse engineering restrictions, and then only as permitted by such Laws); (iv) copy any ideas, features, functions or graphics of the ABB Content; (v) access or use the ABB Content in a way to avoid incurring fees or exceeding usage limits"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE002_OBJ00015",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 2,
+                    "bbox": [
+                        256.3199768066406,
+                        735.5272216796875,
+                        354.3087158203125,
+                        753.2919921875
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "EULA TEMPLATE \u2013 AND D ESCRIPTION V.1.1"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE002_OBJ00016",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 2,
+                    "bbox": [
+                        298.5599670410156,
+                        756.167236328125,
+                        312.3145751953125,
+                        763.6119995117188
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "2/6"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE003_OBJ00025",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 3,
+                    "bbox": [
+                        85.91996765136719,
+                        62.78736877441406,
+                        525.9010620117188,
+                        96.50267791748047
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "or quotas or to circumvent or render inoperative any usage restriction features contained in ABB Content; and/or (vi) remove, obscure, alter, or move ABB\u2019s and its licensors\u2019 proprietary notices. Use of ABB Content other than specifically permitted in this Agreement, is expressly prohibited."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE003_OBJ00026",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 3,
+                    "bbox": [
+                        85.91996765136719,
+                        111.88980102539062,
+                        525.5420532226562,
+                        147.4958953857422
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "8.   Right to Injunctive Relief You acknowledge that Your breach of its obligations with respect to ABB\u2019s proprietary rights will cause irreparable injury to ABB and will entitle ABB to seek injunctive or other equitable relief."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE003_OBJ00027",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 3,
+                    "bbox": [
+                        85.91996765136719,
+                        163.00979614257812,
+                        526.0205688476562,
+                        308.77587890625
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "9.   Warranties YOU EXPRESSLY ACKNOWLEDGE AND AGREE THAT YOUR USE OF THE SOFTWARE IS AT YOUR SOLE RISK. ABB PROVIDES YOU THE SOFTWARE \u201cAS IS\u201d AND \u201cAS AVAILABLE\u201d, WITH ALL FAULTS AND DEFECTS, WITHOUT WARRANTY AND WITHOUT MAINTENANCE OR ANY SUPPORT SERVICES AND SOLELY FOR THE PURPOSE CONTEMPLATED IN THIS AGREEMENT. ABB MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY KIND, AND ABB DISCLAIMS ALL WARRANTIES AND REPRESENTATIONS WHETHER EXPRESS, IMPLIED, STATUTORY OR OTHERWISE WITH RESPECT TO THE SERVICES AND SOFTWARE INCLUDING, WITHOUT LIMITATION, ANY WARRANTY THAT THE SOFTWARE WILL BE SECURE, UNINTERRUPTED AVAILABLE, ERROR FREE OR FREE OF HARMFUL COMPONENTS, OR THAT THE REPORTS PROVIDED ARE ACCURATE, OR ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, SATISFACTORY QUALITY, NON-INFRINGEMENT, QUIET ENJOYMENT, AND ANY WARRANTIES ARISING OUT OF ANY COURSE OF DEALING OR USAGE OF TRADE."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE003_OBJ00028",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 3,
+                    "bbox": [
+                        85.91996765136719,
+                        323.809814453125,
+                        525.8670043945312,
+                        359.6558532714844
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "10.Limited Warranty Obligations of ABB ABB shall provide corrections of, or avoidance procedures for the identified defect. If ABB is unable to provide corrections or avoidance procedures, You may return the Product to ABB."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE003_OBJ00029",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 3,
+                    "bbox": [
+                        85.91996765136719,
+                        375.11187744140625,
+                        525.921142578125,
+                        469.5758361816406
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "Exclusion. The limited warranty does not apply: (a) to any customizations or modifications; (b) if the Prod- uct is not used on the equipment, or in accordance with the documentation, this Agreement or the appli- cable Order; (c) if the Product has been installed (except where installation is Your responsibility and if and to the extent You fully complied with ABB\u2019s installation instructions), implemented, customized, mod- ified, enhanced or altered by You or any third party; (d) to any error or defect caused by You, any third party, or any software, or force majeure; (e) to any error or defect arising as a result of drawings, designs or specifications provided by You; or (f) to any updates. TO THE EXTENT PERMITTED BY LAW, THIS IS YOUR SOLE AND EXCLUSIVE REMEDY FOR ANY BREACH OF THE LIMITED WARRANTIES."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE003_OBJ00030",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 3,
+                    "bbox": [
+                        85.91996765136719,
+                        485.0318603515625,
+                        526.0025024414062,
+                        640.6958618164062
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "DISCLAIMER. EXCEPT AS OTHERWISE PROVIDED HEREIN, ABB MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, WITH RESPECT TO THE PRODUCT, OR ANY MAINTENANCE PROVIDED BY ABB INCLUDING, WITHOUT LIMITATION, ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NONINFRINGEMENT, AND ABB EXPRESSLY DISCLAIMS ANY SUCH WARRANTIES. IN ADDITION, ABB DOES NOT WARRANT THAT: (a) THE PRODUCT WILL OPERATE UNINTERRUPTED OR ERROR-FREE; (b) ALL ERRORS CAN BE CORRECTED; (c) THE PRODUCT IS INVULNERABLE OR THIRD PARTY DISRUPTIONS OR UNAUTHORIZED THIRD PARTY ACCES CAN BE PREVENTED; OR (d) THE APPLICATIONS CONTAINED IN THE PRODUCT ARE DESIGNED TO MEET ALL OF YOUR BUSINESS REQUIREMENTS. YOU ACKNOWLEDGE THAT YOU HAVE ASSESSED FOR YOURSELF THE SUITABILITY AND SECURITY ASPECTS OF THE PRODUCT FOR ITS REQUIREMENTS. IN ADDITION TO OTHER LIMITATIONS OF LIABILITY, ABB IS NOT LIABLE FOR ANY DOWNTIME OR SERVICE INTERRUPTION, FOR ANY LOST, STOLEN OR CORRUPTED DATA, OR FOR ANY OTHER DAMAGES ARISING OUT OF OR RELATING TO ANY UNAUTHORIZED THIRD-PARTY ACCESS."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE003_OBJ00031",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 3,
+                    "bbox": [
+                        85.91996765136719,
+                        655.7297973632812,
+                        525.866943359375,
+                        716.055908203125
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "11. Indemnification ABB shall indemnify and defend You against any claim brought against You by third parties alleging the use of any of the Product: (a) infringes a patent, copyright or trademark registered as of the date ABB provides You with the Product; or (b) misappropriates any third party trade secret (collectively, an \u201cIn- fringement Claim\u201d); provided that (i) You give ABB prompt notification in writing of any such Infringement"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE003_OBJ00023",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 3,
+                    "bbox": [
+                        256.3199768066406,
+                        735.5272216796875,
+                        354.3087158203125,
+                        753.2919921875
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "EULA TEMPLATE \u2013 AND D ESCRIPTION V.1.1"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE003_OBJ00024",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 3,
+                    "bbox": [
+                        298.5599670410156,
+                        756.167236328125,
+                        312.3145446777344,
+                        763.6119995117188
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "3/6"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE004_OBJ00034",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 4,
+                    "bbox": [
+                        85.91998291015625,
+                        63.11178207397461,
+                        525.9932250976562,
+                        316.6959533691406
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "Claim and reasonable assistance, at ABB\u2019s expense, in the defense of such Infringement Claim; and (ii) ABB has the sole authority to defend or settle such Infringement Claim as long as such settlement shall not include a financial obligation on You. Indemnification Limitations. ABB shall have no obligation for any Infringement Claim arising out of or re- lating to: (a) a modification created by or at the direction of You or a third party; (b) use of the Product other than in accordance with the terms of this Agreement, or the specifications provided as part of the Product; (c) use of any of the Product in combination with any other hardware, software or other materi- als, where absent such combination, such that the affected Product would not be the subject of the In- fringement Claim; (d) use of Product or version thereof for which the agreed term has expired; (e) use of the Product without Your implementation of all applicable updates; or (f) any Third-Party Software. Effect of Infringement Claim. If an Infringement Claim is or, in ABB\u2019s reasonable belief, is likely to be as- serted, (a) ABB may require You to discontinue use of the applicable Product immediately; and (b) ABB will, at its sole option, either (i) procure for You the right to use and exercise its rights with respect to the Product; (ii) replace the affected Product with other non-infringing Product or modify the affected Prod- uct to make it not infringing while retaining substantially similar functionality; or (c) if the remedies set forth in clauses (b)(i) and (b)(ii) are not commercially feasible, as determined by ABB in its sole discretion, terminate the affected Order, in whole or in part, and pay You a pro rata refund of the fees paid for the Product, depreciated on a five-year straight line basis. THE PROVISIONS OF THIS SECTION STATE THE SOLE, EXCLUSIVE, AND ENTIRE LIABILITY OF ABB TO CUSTOMER, AND ARE CUSTOMER\u2019S SOLE REMEDY WITH RESPECT TO, ANY CLAIM OR ALLEGATION OF INFRINGEMENT OR MISAPPROPRIATION OF ANY THIRD-PARTY INTELLECTUAL PROPERTY RIGHT."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE004_OBJ00035",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 4,
+                    "bbox": [
+                        85.91998291015625,
+                        331.96990966796875,
+                        525.9330444335938,
+                        514.2158813476562
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "12. Responsibility and liability (limits) ABB\u2019s and its suppliers' entire liability and Your exclusive remedy shall be, at ABB\u2019s sole discretion to, either (i) return of the amount paid, if any or (ii) repair or replacement of the Product that does not meet ABB\u2019s limited warranty, and which is returned to ABB with a copy of Your receipt. This limited warranty is void if failure of the Product has resulted from accident, abuse or misapplication. Any replacement Product will be warranted for the remainder of the original warranty period or thirty (30) days, whichever is longer. NOTWITHSTANDING ANYTHING TO THE CONTRARY AND TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL ABB OR ITS SUPPLIERS BE LIABLE FOR ANY SPECIAL, INCIDENTAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR LOSSES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION, LOSS OR DAMAGE OF DATA, LOSS OF BUSINESS INFORMATION OR ANY OTHER PECUNIARY LOSS) ARISING OUT OF THE USE OF OR INABILITY TO USE THE PRODUCT OR THE PROVISION OF OR FAILURE TO PROVIDE SUPPORT SERVICES, EVEN IF ABB HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. IN ANY CASE, ABB\u2019S ENTIRE LIABILITY UNDER ANY PROVISION OF THIS EULA SHALL BE LIMITED TO THE AMOUNT ACTUALLY PAID BY YOU FOR THE PRODUCT."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE004_OBJ00036",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 4,
+                    "bbox": [
+                        85.91998291015625,
+                        529.4898681640625,
+                        526.0043334960938,
+                        650.7759399414062
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "13. Export Controls Neither party shall export, directly or indirectly any Product in breach of any applicable export control laws, including United States export laws, to any country for which the government or any agency thereof at the time of export requires an export license or other governmental approval without first obtaining such license or approval. Each party undertakes: contractually to oblige any third party to whom it discloses or transfers any such data or Products to make an undertaking to it in similar terms to the one set out above; and if requested, to provide the other party with any reasonable assistance, at the reasonable cost of the other party, to enable it to perform any activity required by any competent government or agency in any relevant juris- diction for the purpose of compliance with any export control laws."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE004_OBJ00037",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 4,
+                    "bbox": [
+                        85.91998291015625,
+                        667.9699096679688,
+                        525.7728271484375,
+                        703.81591796875
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "14.Update, Upgrade, Fix or Patch In the situation where You receive an update, fix or patch to a Product containing any additional or differ- ent terms that are applicable to such update, fix or patch You will accept these additional terms on top of"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE004_OBJ00032",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 4,
+                    "bbox": [
+                        256.3199768066406,
+                        735.5272216796875,
+                        354.3087158203125,
+                        753.2919921875
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "EULA TEMPLATE \u2013 AND D ESCRIPTION V.1.1"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE004_OBJ00033",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 4,
+                    "bbox": [
+                        298.3199768066406,
+                        756.167236328125,
+                        312.5584716796875,
+                        763.6119995117188
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "4/6"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE005_OBJ00040",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 5,
+                    "bbox": [
+                        85.91996765136719,
+                        63.11178207397461,
+                        525.82177734375,
+                        84.37589263916016
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "the current Agreement. The additional or different terms may replace or modify the terms of this Agree- ment."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE005_OBJ00041",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 5,
+                    "bbox": [
+                        85.91996765136719,
+                        101.80984497070312,
+                        525.9930419921875,
+                        186.37596130371094
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "15.Term, extension and termination This Agreement is effective until terminated. ABB may terminate the Agreement if You fail to comply with the terms of this Agreement. If the Agreement is terminated for any reason by either party, You agree to promptly discontinue use of and destroy all copies of the Product. Any terms of this Agreement that by their nature extend beyond termination of this Agreement remain in effect until fulfilled and apply to both parties\u2019 respective succes- sors and assignees."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE005_OBJ00042",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 5,
+                    "bbox": [
+                        85.91996765136719,
+                        203.80990600585938,
+                        525.8737182617188,
+                        276.1358947753906
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "16.Territory, applicable law and law forum (dispute resolution mechanism) This Agreement and performance hereunder shall be governed by and construed in accordance with the substantive law of Switzerland excluding both its conflict of law's provisions and the United Nations Con- vention on Contracts for the International Sale of Goods (Vienna, 1980). Any dispute, controversy or claim arising out of or in connection with this EULA, or the breach, termination or invalidity thereof, shall be finally settled by the courts of Zurich, Switzerland."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE005_OBJ00043",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 5,
+                    "bbox": [
+                        85.91996765136719,
+                        291.5919189453125,
+                        525.8209838867188,
+                        325.09588623046875
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "If any provision of this Agreement is invalid, illegal or unenforceable under any applicable statute or rule of law, it is to that extent to be deemed omitted, and the remaining provisions shall not be affected in any way."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE005_OBJ00044",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 5,
+                    "bbox": [
+                        85.91996765136719,
+                        340.12982177734375,
+                        525.7567749023438,
+                        412.69586181640625
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "17. Code of conduct and anti-bribery law ABB maintains a set of codes of conduct and guidelines related to ABB\u2019s, its employees' and its contrac- tors/ subcontractors' business conduct, including anti-bribery, anti-corruption and conflict of interest. ABB also requires its suppliers to comply with such codes of conduct or have equivalent codes of conduct for  their  companies,  employees  and  contractors/subcontractors,  accessible  at http://new.abb.com/about/integrity/standards/abb-code-of-conduct ."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE005_OBJ00045",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 5,
+                    "bbox": [
+                        85.91999816894531,
+                        427.72979736328125,
+                        525.6052856445312,
+                        463.57586669921875
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "18.Choice of Language The original of the Agreement is in English. If the Contract is translated into any other language the Eng- lish version shall control."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE005_OBJ00046",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 5,
+                    "bbox": [
+                        85.91999816894531,
+                        478.8498229980469,
+                        525.9998779296875,
+                        661.3359375
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "19.General Provisions Force majeure.  ABB shall not be in breach of the Agreement nor liable for delay in performing, or failure to perform, any of its obligations under the Agreement if such delay or failure result from events, circum- stances or causes beyond its reasonable control, including: (i) acts of God, flood, drought, earthquake or other natural disaster; (ii) epidemic or pandemic; (iii) terrorist attack, civil war, cyber-attacks, civil com- motion or riots, war, threat of or preparation for war, armed conflict, imposition of sanctions, embargo, or breaking off of diplomatic relations; (iv) nuclear, chemical or biological contamination or sonic boom; (v) any Laws or any action taken by a government or public authority, including without limitation impos- ing an export or import restriction, quota or prohibition, or failing to grant a necessary license or consent; collapse of buildings, fire or explosion; and (vi) any labor or trade dispute, strikes, industrial action or lockouts; Assignment and other dealings. ABB may at any time assign, transfer, mortgage, charge or deal in any other manner with all or any of its rights under the Agreement. You shall not, without the prior written consent of ABB, assign, transfer, mortgage, charge, subcontract, declare a trust over or deal in any other manner with any or all of its rights or obligations under the Agreement."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE005_OBJ00047",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 5,
+                    "bbox": [
+                        85.91999816894531,
+                        676.5518798828125,
+                        525.6603393554688,
+                        697.81591796875
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "Business Contact Information . Subject to them complying with the ABB Data Privacy Policy and privacy laws applicable to ABB, ABB and its Affiliates, and their subcontractors (including those who process data"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE005_OBJ00038",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 5,
+                    "bbox": [
+                        256.3199768066406,
+                        735.5272216796875,
+                        354.3087158203125,
+                        753.2919921875
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "EULA TEMPLATE \u2013 AND D ESCRIPTION V.1.1"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE005_OBJ00039",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 5,
+                    "bbox": [
+                        298.5599670410156,
+                        756.167236328125,
+                        312.55279541015625,
+                        763.6119995117188
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "5/6"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE006_OBJ00050",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 6,
+                    "bbox": [
+                        85.91998291015625,
+                        63.11178207397461,
+                        525.9932861328125,
+                        96.61588287353516
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "on their behalf), may, wherever they do business, store and otherwise process business contact in-for- mation (for example name, business telephone, address, email and user IDs) of You, Your personnel and Users for the purpose of business dealings with them."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE006_OBJ00051",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 6,
+                    "bbox": [
+                        85.91998291015625,
+                        112.07186126708984,
+                        525.918701171875,
+                        255.4960174560547
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "Data Protection.  The parties agree that You shall be the data controller, who shall ensure compliance with the applicable data protection laws, in particular the lawfulness of the processing of personal data. ABB shall be processing personal data on Your behalf in accordance with the ABB Data Privacy Policy and shall ensure compliance only with regard to those obligations under applicable data protection laws that are specifically directed to processors and shall act according to Your lawful instructions. ABB\u2019s personnel engaged in the Processing of Personal Data are informed of the confidential nature of the Personal Data, have received appropriate training on their responsibilities and have executed written confidentiality agreements. ABB may, and You agree that You will not withhold or delay Your consent if needed, to any changes to this data protection clause and/or to any additional data processing or data protection agree- ments which in the reasonable opinion of ABB are required to be made in order to comply with applicable data protection laws and regulations and/or with guidelines from any competent supervisory authority, and their application to the services provided by ABB from time to time."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE006_OBJ00052",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 6,
+                    "bbox": [
+                        85.91998291015625,
+                        270.9519958496094,
+                        525.9932861328125,
+                        389.89593505859375
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "Severance.  If any provision or part-provision of this Agreement is or becomes invalid, illegal or unenforce- able, it shall be deemed modified to the minimum extent necessary to make it valid, legal and enforce- able. If such modification is not possible, the relevant provision or part-provision shall be deemed deleted. Any modification to or deletion of a provision or part-provision under this Section shall not affect the validity and enforceability of Notices. All notices or other communications must be in writing and will be deemed to have been duly given (a) when delivered by hand (with written confirmation of receipt); or (b) two (2) calendar days after being deposited for delivery with a nationally recognized overnight delivery service and addressed to the appropriate address (or to such other address as a party may designate by written notice to the other party).  All notices to ABB shall be addressed to the attention of ABB\u2019s Chief Financial Officer with a copy delivered to ABB\u2019s General Counsel."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE006_OBJ00053",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 6,
+                    "bbox": [
+                        85.91999053955078,
+                        405.3519592285156,
+                        525.8392333984375,
+                        426.6159362792969
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "Third parties beneficiaries . No one other than a party to the Agreement shall be a beneficiary of the Agreement or shall have any right to enforce any of its terms, unless specified in the Agreement."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE006_OBJ00048",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 6,
+                    "bbox": [
+                        256.3199768066406,
+                        735.5272216796875,
+                        354.3087158203125,
+                        753.2919921875
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "EULA TEMPLATE \u2013 AND D ESCRIPTION V.1.1"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE006_OBJ00049",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 6,
+                    "bbox": [
+                        298.3199768066406,
+                        756.167236328125,
+                        312.6329345703125,
+                        763.6119995117188
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "6/6"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                }
+            ]
+        }
+    ]
+}

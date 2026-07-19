@@ -1,0 +1,82 @@
+{
+    "document": {
+        "document_id": "TEST_edd94253",
+        "filename": "TEST_edd94253.pdf",
+        "pages": 6,
+        "metadata": {
+            "format": "PDF 1.4",
+            "title": "",
+            "author": "",
+            "subject": "",
+            "keywords": "",
+            "creator": "",
+            "producer": "PDF-XChange Standard (10.5.2 build 395) [GDI] [Windows 11 Enterprise x64 (Build 22631)]",
+            "creationDate": "D:20250513151632+03'00'",
+            "modDate": "D:20250513151640+03'00'",
+            "trapped": "",
+            "encryption": null
+        }
+    },
+    "pages": [
+        {
+            "page": 1,
+            "text_length": 2941,
+            "word_count": 443,
+            "image_count": 0,
+            "vector_objects": 4,
+            "route": [
+                "native_text"
+            ]
+        },
+        {
+            "page": 2,
+            "text_length": 4431,
+            "word_count": 712,
+            "image_count": 0,
+            "vector_objects": 0,
+            "route": [
+                "native_text"
+            ]
+        },
+        {
+            "page": 3,
+            "text_length": 4038,
+            "word_count": 630,
+            "image_count": 0,
+            "vector_objects": 0,
+            "route": [
+                "native_text"
+            ]
+        },
+        {
+            "page": 4,
+            "text_length": 4509,
+            "word_count": 749,
+            "image_count": 0,
+            "vector_objects": 0,
+            "route": [
+                "native_text"
+            ]
+        },
+        {
+            "page": 5,
+            "text_length": 3691,
+            "word_count": 568,
+            "image_count": 0,
+            "vector_objects": 0,
+            "route": [
+                "native_text"
+            ]
+        },
+        {
+            "page": 6,
+            "text_length": 2744,
+            "word_count": 436,
+            "image_count": 0,
+            "vector_objects": 1,
+            "route": [
+                "native_text"
+            ]
+        }
+    ]
+}

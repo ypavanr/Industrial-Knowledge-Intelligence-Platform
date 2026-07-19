@@ -1,5 +1,6 @@
 import os
 import sys
+import time
 import asyncio
 import tempfile
 import subprocess
@@ -50,7 +51,7 @@ import torch
 import nest_asyncio
 import uvicorn
 from PIL import Image
-from fastapi import FastAPI, UploadFile, File, HTTPException
+from fastapi import FastAPI, UploadFile, File, HTTPException, Request
 from pyngrok import ngrok
 
 from docling.document_converter import DocumentConverter, PdfFormatOption
@@ -74,6 +75,48 @@ logging.getLogger("easyocr").setLevel(logging.ERROR)
 
 # Initialize FastAPI
 app = FastAPI(title="Docling Text Extraction API")
+
+# Request logging - every request gets one line with a timestamp, and
+# /extract additionally logs the filename it received and what it produced.
+# Written to both stdout (visible in the Colab cell output) and a log file
+# so it survives after the cell output scrolls away.
+LOG_FILE = "/content/api_requests.log" if os.path.isdir("/content") else "api_requests.log"
+
+request_logger = logging.getLogger("api_requests")
+request_logger.setLevel(logging.INFO)
+request_logger.propagate = False
+_log_formatter = logging.Formatter("%(asctime)s | %(message)s", datefmt="%Y-%m-%d %H:%M:%S")
+
+_stream_handler = logging.StreamHandler()
+_stream_handler.setFormatter(_log_formatter)
+request_logger.addHandler(_stream_handler)
+
+try:
+    _file_handler = logging.FileHandler(LOG_FILE)
+    _file_handler.setFormatter(_log_formatter)
+    request_logger.addHandler(_file_handler)
+    print(f"Logging API requests to stdout and {LOG_FILE}")
+except OSError as e:
+    print(f"Could not open log file {LOG_FILE} ({e}) - logging to stdout only.")
+
+
+@app.middleware("http")
+async def log_requests(request: Request, call_next):
+    start = time.monotonic()
+    client_ip = request.client.host if request.client else "unknown"
+    try:
+        response = await call_next(request)
+    except Exception:
+        duration_ms = (time.monotonic() - start) * 1000
+        request_logger.info(
+            f"{client_ip} {request.method} {request.url.path} -> ERROR ({duration_ms:.1f}ms)"
+        )
+        raise
+    duration_ms = (time.monotonic() - start) * 1000
+    request_logger.info(
+        f"{client_ip} {request.method} {request.url.path} -> {response.status_code} ({duration_ms:.1f}ms)"
+    )
+    return response
 
 GPU_AVAILABLE = torch.cuda.is_available()
 if GPU_AVAILABLE:
@@ -245,10 +288,14 @@ async def extract_document(file: UploadFile = File(...)):
     filename = file.filename
     suffix = os.path.splitext(filename.lower())[1]
 
+    request_logger.info(f"/extract received file='{filename}' size={len(contents)}B")
+
     if suffix not in SUPPORTED_SUFFIXES:
+        request_logger.info(f"/extract rejected file='{filename}' reason='unsupported format {suffix}'")
         raise HTTPException(status_code=400, detail="Unsupported file format. Use PDF, PNG, JPEG, etc.")
 
     tmp_path = None
+    start = time.monotonic()
     try:
         with tempfile.NamedTemporaryFile(delete=False, suffix=suffix) as tmp:
             tmp.write(contents)
@@ -259,10 +306,19 @@ async def extract_document(file: UploadFile = File(...)):
     except HTTPException:
         raise
     except Exception as e:
+        request_logger.info(f"/extract failed file='{filename}' error='{e}'")
         raise HTTPException(status_code=500, detail=f"Processing error: {str(e)}")
     finally:
         if tmp_path and os.path.exists(tmp_path):
             os.remove(tmp_path)
+
+    duration_s = time.monotonic() - start
+    tables = sum(len(p["tables"]) for p in results)
+    figures = sum(len(p["figures"]) for p in results)
+    request_logger.info(
+        f"/extract completed file='{filename}' pages={len(results)} "
+        f"tables={tables} figures={figures} took={duration_s:.2f}s"
+    )
 
     return {
         "filename": filename,

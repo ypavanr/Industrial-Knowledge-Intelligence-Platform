@@ -1,0 +1,146 @@
+[
+    {
+        "page": 1,
+        "metrics": {
+            "text_length": 2940,
+            "image_count": 0,
+            "vector_count": 4,
+            "page_width": 612.0,
+            "page_height": 792.0
+        },
+        "characteristics": {
+            "native_pdf": true,
+            "scanned": false,
+            "contains_text": true,
+            "contains_table": false,
+            "contains_diagram": false
+        },
+        "tasks": [
+            {
+                "name": "text_extraction",
+                "priority": 1,
+                "confidence": 0.99
+            }
+        ]
+    },
+    {
+        "page": 2,
+        "metrics": {
+            "text_length": 4430,
+            "image_count": 0,
+            "vector_count": 0,
+            "page_width": 612.0,
+            "page_height": 792.0
+        },
+        "characteristics": {
+            "native_pdf": true,
+            "scanned": false,
+            "contains_text": true,
+            "contains_table": false,
+            "contains_diagram": false
+        },
+        "tasks": [
+            {
+                "name": "text_extraction",
+                "priority": 1,
+                "confidence": 0.99
+            }
+        ]
+    },
+    {
+        "page": 3,
+        "metrics": {
+            "text_length": 4037,
+            "image_count": 0,
+            "vector_count": 0,
+            "page_width": 612.0,
+            "page_height": 792.0
+        },
+        "characteristics": {
+            "native_pdf": true,
+            "scanned": false,
+            "contains_text": true,
+            "contains_table": false,
+            "contains_diagram": false
+        },
+        "tasks": [
+            {
+                "name": "text_extraction",
+                "priority": 1,
+                "confidence": 0.99
+            }
+        ]
+    },
+    {
+        "page": 4,
+        "metrics": {
+            "text_length": 4508,
+            "image_count": 0,
+            "vector_count": 0,
+            "page_width": 612.0,
+            "page_height": 792.0
+        },
+        "characteristics": {
+            "native_pdf": true,
+            "scanned": false,
+            "contains_text": true,
+            "contains_table": false,
+            "contains_diagram": false
+        },
+        "tasks": [
+            {
+                "name": "text_extraction",
+                "priority": 1,
+                "confidence": 0.99
+            }
+        ]
+    },
+    {
+        "page": 5,
+        "metrics": {
+            "text_length": 3690,
+            "image_count": 0,
+            "vector_count": 0,
+            "page_width": 612.0,
+            "page_height": 792.0
+        },
+        "characteristics": {
+            "native_pdf": true,
+            "scanned": false,
+            "contains_text": true,
+            "contains_table": false,
+            "contains_diagram": false
+        },
+        "tasks": [
+            {
+                "name": "text_extraction",
+                "priority": 1,
+                "confidence": 0.99
+            }
+        ]
+    },
+    {
+        "page": 6,
+        "metrics": {
+            "text_length": 2743,
+            "image_count": 0,
+            "vector_count": 1,
+            "page_width": 612.0,
+            "page_height": 792.0
+        },
+        "characteristics": {
+            "native_pdf": true,
+            "scanned": false,
+            "contains_text": true,
+            "contains_table": false,
+            "contains_diagram": false
+        },
+        "tasks": [
+            {
+                "name": "text_extraction",
+                "priority": 1,
+                "confidence": 0.99
+            }
+        ]
+    }
+]

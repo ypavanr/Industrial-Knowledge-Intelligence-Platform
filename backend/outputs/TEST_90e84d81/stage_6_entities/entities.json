@@ -1,0 +1,31 @@
+{
+    "document_id": "TEST_90e84d81",
+    "entities": [
+        {
+            "id": "ENT_04EE5611EB30",
+            "type": "Motor",
+            "name": "AC Induction Motor",
+            "aliases": [
+                "AC Motor"
+            ],
+            "description": "Main drive motor",
+            "page": 1,
+            "section": "SEC000",
+            "confidence": 0.95,
+            "source_text": "10/07/2026, 21:55 Equipment Work Order Backlog Report - Summary historical backlog\nView the following sample report.\nhttps://help.trimble.com/doc/spectrum/spectrum/equipment/preventive-maintenance/spectrum-menus/reports-overview/equipment-work-order-backlog-report/equipment-work-order-backlog-report---summary-historical-backlog 1/1"
+        },
+        {
+            "id": "ENT_1EE243FB8F77",
+            "type": "Pump",
+            "name": "Centrifugal Pump",
+            "aliases": [
+                "Pump"
+            ],
+            "description": "Cooling pump",
+            "page": 1,
+            "section": "SEC000",
+            "confidence": 0.92,
+            "source_text": "10/07/2026, 21:55 Equipment Work Order Backlog Report - Summary historical backlog\nView the following sample report.\nhttps://help.trimble.com/doc/spectrum/spectrum/equipment/preventive-maintenance/spectrum-menus/reports-overview/equipment-work-order-backlog-report/equipment-work-order-backlog-report---summary-historical-backlog 1/1"
+        }
+    ]
+}

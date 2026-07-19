@@ -1,0 +1,33 @@
+{
+    "document": {
+        "document_id": "TEST_90e84d81",
+        "filename": "TEST_90e84d81.pdf",
+        "pages": 1,
+        "metadata": {
+            "format": "PDF 1.4",
+            "title": "Equipment Work Order Backlog Report - Summary historical backlog | Trimble Help",
+            "author": "",
+            "subject": "",
+            "keywords": "",
+            "creator": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+            "producer": "Skia/PDF m150",
+            "creationDate": "D:20260710162501+00'00'",
+            "modDate": "D:20260710162501+00'00'",
+            "trapped": "",
+            "encryption": null
+        }
+    },
+    "pages": [
+        {
+            "page": 1,
+            "text_length": 334,
+            "word_count": 18,
+            "image_count": 1,
+            "vector_objects": 0,
+            "route": [
+                "native_text",
+                "image_analysis"
+            ]
+        }
+    ]
+}

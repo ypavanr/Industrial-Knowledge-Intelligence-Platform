@@ -1,0 +1,15 @@
+{
+    "document_id": "TEST_90e84d81",
+    "relationships": [
+        {
+            "id": "REL00001",
+            "source_id": "ENT_04EE5611EB30",
+            "target_id": "ENT_1EE243FB8F77",
+            "relationship_type": "CONNECTED_TO",
+            "confidence": 0.95,
+            "evidence": "Mocked relationship evidence.",
+            "page": 1,
+            "section": "SEC000"
+        }
+    ]
+}

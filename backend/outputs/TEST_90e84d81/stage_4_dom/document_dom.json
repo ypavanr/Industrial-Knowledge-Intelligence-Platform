@@ -1,0 +1,71 @@
+{
+    "document_id": "TEST_90e84d81",
+    "title": "",
+    "sections": [
+        {
+            "id": "SEC000",
+            "title": "ROOT",
+            "page_start": 1,
+            "page_end": 1,
+            "children": [
+                {
+                    "id": "PAGE001_OBJ00002",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        24.0,
+                        16.50374984741211,
+                        751.9957885742188,
+                        24.498750686645508
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "10/07/2026, 21:55 Equipment Work Order Backlog Report - Summary historical backlog"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00001",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        33.75,
+                        41.25,
+                        198.01318359375,
+                        53.25
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "View the following sample report."
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                },
+                {
+                    "id": "PAGE001_OBJ00003",
+                    "category": "paragraph",
+                    "extractor": "PyMuPDF",
+                    "page": 1,
+                    "bbox": [
+                        24.0,
+                        819.0037231445312,
+                        1166.98974609375,
+                        826.998779296875
+                    ],
+                    "confidence": 1.0,
+                    "content": {
+                        "text": "https://help.trimble.com/doc/spectrum/spectrum/equipment/preventive-maintenance/spectrum-menus/reports-overview/equipment-work-order-backlog-report/equipment-work-order-backlog-report---summary-historical-backlog 1/1"
+                    },
+                    "metadata": {
+                        "source": "PyMuPDF"
+                    }
+                }
+            ]
+        }
+    ]
+}

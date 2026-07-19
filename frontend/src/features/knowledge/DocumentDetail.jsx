@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { getStageOutput } from '../../services/backendApi';
 import { Badge } from '../../components/ui/Badge';
 import { AlertCircle, Clock } from 'lucide-react';
 
@@ -33,6 +34,29 @@ function Info({ label, value }) {
 }
 
 export function DocumentDetail({ detail, loading, error }) {
+  const [selectedStage, setSelectedStage] = useState(null);
+  const [stageData, setStageData] = useState(null);
+  const [loadingStage, setLoadingStage] = useState(false);
+  const [stageError, setStageError] = useState(null);
+
+  const fetchStageOutput = async (stageName) => {
+    if (selectedStage === stageName) return;
+    
+    setSelectedStage(stageName);
+    setLoadingStage(true);
+    setStageError(null);
+    
+    try {
+      const data = await getStageOutput(detail.id || detail.document_id, stageName);
+      setStageData(data);
+    } catch (err) {
+      setStageError(err.message || 'Failed to load output for this stage');
+      setStageData(null);
+    } finally {
+      setLoadingStage(false);
+    }
+  };
+
   if (loading) return <div className="p-4 text-sm text-slate-500">Loading detail…</div>;
   if (error) {
     return (
@@ -132,6 +156,42 @@ export function DocumentDetail({ detail, loading, error }) {
           </div>
         </div>
       )}
+
+      {/* Pipeline Stage JSON Viewer */}
+      <div className="mt-8">
+        <h5 className="font-semibold text-slate-700 mb-2">Validate Pipeline Outputs</h5>
+        <div className="bg-white rounded-md border border-slate-200 p-4">
+          <div className="flex flex-wrap gap-2 mb-4 pb-4 border-b border-slate-100">
+            {['stage_1_ingestion', 'stage_2_page_intelligence', 'stage_3_extraction', 'stage_4_dom', 'stage_5_knowledge', 'stage_6_entities', 'stage_7_relationships', 'stage_8_graph', 'stage_9_vector'].map((stage) => (
+              <button
+                key={stage}
+                onClick={() => fetchStageOutput(stage)}
+                className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors ${
+                  selectedStage === stage 
+                    ? 'bg-blue-600 text-white shadow-sm' 
+                    : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                }`}
+              >
+                {stage.replace(/stage_\d+_/, '').replace(/_/g, ' ').toUpperCase()}
+              </button>
+            ))}
+          </div>
+          
+          <div className="bg-slate-900 rounded-md p-4 min-h-[200px] max-h-[500px] overflow-auto">
+            {loadingStage ? (
+              <div className="text-slate-400 text-sm font-mono flex items-center justify-center h-full">Fetching JSON data...</div>
+            ) : stageError ? (
+              <div className="text-red-400 text-sm font-mono flex items-center justify-center h-full">{stageError}</div>
+            ) : stageData ? (
+              <pre className="text-green-400 text-xs font-mono whitespace-pre-wrap">
+                {JSON.stringify(stageData, null, 2)}
+              </pre>
+            ) : (
+              <div className="text-slate-500 text-sm font-mono flex items-center justify-center h-full">Select a stage to view its raw JSON output</div>
+            )}
+          </div>
+        </div>
+      </div>
     </div>
   );
 }

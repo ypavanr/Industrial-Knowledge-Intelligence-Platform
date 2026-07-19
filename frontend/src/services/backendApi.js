@@ -92,6 +92,27 @@ export async function getStatus(documentId) {
   return request(`/status/${documentId}`);
 }
 
+export async function getStageOutput(documentId, stage, filename = 'document_profile.json') {
+  // Mapping stage name to default filenames based on backend structure
+  const fileMap = {
+    'stage_1_ingestion': 'document_profile.json',
+    'stage_2_page_intelligence': 'page_analysis.json',
+    'stage_3_extraction': 'extraction_results.json',
+    'stage_4_dom': 'document_dom.json',
+    'stage_5_knowledge': 'knowledge_understanding.json',
+    'stage_6_entities': 'entities.json',
+    'stage_7_relationships': 'relationships.json',
+    'stage_8_graph': 'graph_statistics.json',
+    'stage_9_vector': 'vector_overview.json',
+  };
+  
+  const targetFilename = fileMap[stage] || filename;
+  
+  // Note: this assumes the API base URL has been updated to point to the FastAPI backend with /api/v1 prefix,
+  // or we can construct the path directly for the new routes.
+  return request(`/api/v1/documents/${documentId}/outputs/${stage}?filename=${targetFilename}`);
+}
+
 /** Irreversible: deletes every document row (DB) and every object (MinIO). */
 export async function clearAllDocuments() {
   console.warn('[Knowledge] Clearing the entire document library...');

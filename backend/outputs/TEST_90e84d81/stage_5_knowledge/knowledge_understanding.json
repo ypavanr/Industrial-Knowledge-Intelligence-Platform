@@ -1,0 +1,27 @@
+{
+    "document_id": "TEST_90e84d81",
+    "sections": [
+        {
+            "document_id": "TEST_90e84d81",
+            "section_id": "SEC000",
+            "summary": "This section describes the equipment specifications.",
+            "purpose": "Provide technical specs.",
+            "section_type": "Specs",
+            "semantic_tags": [
+                "Specs",
+                "Equipment"
+            ],
+            "is_procedural": false,
+            "is_descriptive": true,
+            "has_warning": false,
+            "has_troubleshooting": false,
+            "has_installation": false,
+            "has_maintenance": false,
+            "has_safety": false,
+            "confidence": 0.99,
+            "page_start": 1,
+            "page_end": 1,
+            "source_text": "10/07/2026, 21:55 Equipment Work Order Backlog Report - Summary historical backlog\nView the following sample report.\nhttps://help.trimble.com/doc/spectrum/spectrum/equipment/preventive-maintenance/spectrum-menus/reports-overview/equipment-work-order-backlog-report/equipment-work-order-backlog-report---summary-historical-backlog 1/1"
+        }
+    ]
+}

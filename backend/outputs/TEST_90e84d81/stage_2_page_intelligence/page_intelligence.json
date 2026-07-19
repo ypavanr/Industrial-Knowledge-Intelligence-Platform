@@ -1,0 +1,26 @@
+[
+    {
+        "page": 1,
+        "metrics": {
+            "text_length": 333,
+            "image_count": 1,
+            "vector_count": 0,
+            "page_width": 1191.1199951171875,
+            "page_height": 841.9199829101562
+        },
+        "characteristics": {
+            "native_pdf": true,
+            "scanned": false,
+            "contains_text": true,
+            "contains_table": false,
+            "contains_diagram": false
+        },
+        "tasks": [
+            {
+                "name": "text_extraction",
+                "priority": 1,
+                "confidence": 0.99
+            }
+        ]
+    }
+]
